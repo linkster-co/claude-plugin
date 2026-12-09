@@ -1,0 +1,27 @@
+{
+  "name": "linkster",
+  "displayName": "Linkster",
+  "version": "0.1.0",
+  "description": "Ask Claude about your influencer marketing in Linkster: find creators, see what every campaign brings in, and keep your work up to date.",
+  "author": {
+    "name": "Linkster GmbH",
+    "email": "support@linkster.co",
+    "url": "https://linkster.co"
+  },
+  "homepage": "https://linkster.co",
+  "repository": "https://github.com/linkster-co/claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "influencer-marketing",
+    "affiliate-marketing",
+    "campaigns",
+    "creators",
+    "performance",
+    "influencer-discovery",
+    "creator-discovery"
+  ],
+  "icon": "./assets/icon.svg",
+  "supportUrl": "mailto:support@linkster.co",
+  "privacyPolicyUrl": "https://www.linkster.co/privacy-policy/",
+  "termsOfServiceUrl": "https://serv.linkster.co/terms/ai-connections?locale=en"
+}

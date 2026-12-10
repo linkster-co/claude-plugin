@@ -1,8 +1,8 @@
 {
   "name": "linkster",
   "displayName": "Linkster",
-  "version": "0.2.1",
-  "description": "Ask Claude about your influencer marketing in Linkster: find creators, see what every campaign brings in, and keep your work up to date.",
+  "version": "0.2.2",
+  "description": "Work in Linkster just by asking Claude: check clicks, sales and ROI for every campaign and creator, discover new creators, and create or update campaigns, cooperations, creators and notes in a sentence.",
   "author": {
     "name": "Linkster GmbH",
     "email": "support@linkster.co",

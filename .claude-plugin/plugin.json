@@ -1,7 +1,7 @@
 {
   "name": "linkster",
   "displayName": "Linkster",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Work in Linkster just by asking Claude: check clicks, sales and ROI for every campaign and creator, discover new creators, and create or update campaigns, cooperations, creators and notes in a sentence.",
   "author": {
     "name": "Linkster GmbH",
@@ -20,7 +20,7 @@
     "influencer-discovery",
     "creator-discovery"
   ],
-  "icon": "./assets/icon.svg",
+  "icon": "./assets/icon.png",
   "supportUrl": "mailto:support@linkster.co",
   "privacyPolicyUrl": "https://www.linkster.co/privacy-policy/",
   "termsOfServiceUrl": "https://serv.linkster.co/terms/ai-connections?locale=en"
